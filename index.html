@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing Cards</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { background:#f0f2f5; padding:40px 20px; }
+h1 { text-align:center; margin-bottom:10px; }
+p.sub { text-align:center; color:#666; margin-bottom:30px; }
+.cards { display:flex; gap:20px; justify-content:center; flex-wrap:wrap; max-width:1000px; margin:auto; }
+.card { background:white; padding:30px; border-radius:15px; width:300px; text-align:center; box-shadow:0 5px 15px rgba(0,0,0,0.1); }
+.card.popular { border:3px solid #6c5ce7; transform:scale(1.05); }
+.card h2 { margin-bottom:10px; }
+.price { font-size:36px; font-weight:bold; margin:15px 0; color:#6c5ce7; }
+.price span { font-size:16px; color:#888; }
+.card ul { list-style:none; margin:20px 0; text-align:left; }
+.card ul li { padding:8px 0; border-bottom:1px solid #eee; }
+.card ul li::before { content:"✓ "; color:green; font-weight:bold; }
+button { background:#6c5ce7; color:white; border:none; padding:12px 25px; border-radius:25px; cursor:pointer; font-size:16px; width:100%; }
+button:hover { background:#5a4bd1; }
+@media (max-width:600px) {
+  .card.popular { transform:scale(1); }
+}
+</style>
+</head>
+<body>
+<h1>Choose Your Plan</h1>
+<p class="sub">Simple pricing for everyone</p>
+<div class="cards">
+  <div class="card">
+    <h2>Basic</h2>
+    <div class="price">₹0<span>/month</span></div>
+    <ul><li>1 Project</li><li>Basic Support</li><li>1GB Storage</li></ul>
+    <button>Start Free</button>
+  </div>
+  <div class="card popular">
+    <h2>Pro ⭐ Most Popular</h2>
+    <div class="price">₹499<span>/month</span></div>
+    <ul><li>10 Projects</li><li>Priority Support</li><li>10GB Storage</li><li>Custom Domain</li></ul>
+    <button>Go Pro</button>
+  </div>
+  <div class="card">
+    <h2>Premium</h2>
+    <div class="price">₹999<span>/month</span></div>
+    <ul><li>Unlimited Projects</li><li>24/7 Support</li><li>100GB Storage</li><li>Custom Domain</li></ul>
+    <button>Go Premium</button>
+  </div>
+</div>
+</body>
+</html>
